@@ -4,6 +4,10 @@ All notable changes to typedb-lean. The format follows [Keep a Changelog](https:
 
 ## [Unreleased]
 
+### Changed
+
+- CI builds and unit-tests macOS on `macos-15`; GitHub retired the `macos-14` runner.
+
 ## [0.2.0] - 2026-12-02
 
 Lean `v4.37.0-rc1`. Projects that depend on typedb-lean must use the same Lean toolchain; stay on `v0.1.0` for Lean `v4.35.0`.

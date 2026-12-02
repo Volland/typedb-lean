@@ -23,7 +23,7 @@ jobs:
           - os: ubuntu-24.04-arm
             integration: true
             bench: false
-          - os: macos-14
+          - os: macos-15
             integration: false
             bench: false
     runs-on: ${{ matrix.os }}

@@ -82,7 +82,7 @@ def versionPin : UnitTest := ⟨"native: one version pin", do
 -- @tg: verifies:: [[openspec:native-driver#Supported platforms#CI matrix is green]] {level: unit}
 def ciMatrix : UnitTest := ⟨"native: CI matrix covers every platform", do
   let ci ← IO.FS.readFile ".github/workflows/ci.yaml"
-  for os in ["ubuntu-latest", "ubuntu-24.04-arm", "macos-14"] do
+  for os in ["ubuntu-latest", "ubuntu-24.04-arm", "macos-15"] do
     unitCheck (Str.contains ci s!"os: {os}") s!"{os} in the matrix"
   let blocks := (ci.splitOn "- os: ").drop 1
   let integration := blocks.filter (Str.contains · "integration: true")
