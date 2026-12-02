@@ -28,12 +28,12 @@
       </div>
       <div class="install">
         <span class="muted">lakefile.lean</span>
-        <code>require «typedb-lean» from git "https://github.com/Volland/typedb-lean" @ "v0.1.0"</code>
-        <button class="copy" data-copy='require «typedb-lean» from git "https://github.com/Volland/typedb-lean" @ "v0.1.0"'>Copy</button>
+        <code>require «typedb-lean» from git "https://github.com/Volland/typedb-lean" @ "v0.2.0"</code>
+        <button class="copy" data-copy='require «typedb-lean» from git "https://github.com/Volland/typedb-lean" @ "v0.2.0"'>Copy</button>
       </div>
       <div class="badges" style="margin:1.1rem 0 0">
         <span class="badge">TypeDB <b>3.14</b></span>
-        <span class="badge">Lean <b>4.35</b></span>
+        <span class="badge">Lean <b>4.37</b></span>
         <span class="badge">Linux · macOS arm64</span>
         <span class="badge">Apache-2.0</span>
       </div>
@@ -377,7 +377,7 @@ example (v : Secret) : Query .read := typeql!"match $p has id {v};"</code></pre>
         <h3>Add the package</h3>
         <p class="muted">The first build compiles TypeDB's C driver; later builds reuse it.</p>
         <pre><code class="lang-lean">require «typedb-lean» from git
-  "https://github.com/Volland/typedb-lean" @ "v0.1.0"</code></pre>
+  "https://github.com/Volland/typedb-lean" @ "v0.2.0"</code></pre>
       </div>
       <div class="step reveal">
         <h3>Start TypeDB</h3>
@@ -435,7 +435,7 @@ example (v : Secret) : Query .read := typeql!"match $p has id {v};"</code></pre>
       <details><summary>Do I need to know TypeDB already?</summary><p>No. Chapter 2 of the <a href="book/02-typedb-basics.html">mini book</a> teaches entities, relations, attributes, roles and TypeQL from scratch, with queries you can run.</p></details>
       <details><summary>Do I need to know Lean already?</summary><p>Basic functional programming helps. Chapter 3, <a href="book/03-lean-basics.html">Just enough Lean</a>, covers structures, type classes, <code>do</code> notation and the bit of dependent typing the library uses.</p></details>
       <details><summary>Which TypeDB versions are supported?</summary><p>TypeDB 3.x. The library builds the official C driver at a pinned version (currently 3.14.0), and its integration tests run against a <code>typedb/typedb</code> container of that version.</p></details>
-      <details><summary>Which platforms?</summary><p>Linux x86_64, Linux arm64 and macOS arm64, with Lean <code>v4.35.0</code>. Building needs a Rust toolchain and <code>protoc</code>, or a prebuilt driver library via <code>TYPEDB_DRIVER_LIB</code>.</p></details>
+      <details><summary>Which platforms?</summary><p>Linux x86_64, Linux arm64 and macOS arm64, with Lean <code>v4.37.0-rc1</code>. Building needs a Rust toolchain and <code>protoc</code>, or a prebuilt driver library via <code>TYPEDB_DRIVER_LIB</code>.</p></details>
       <details><summary>Can I connect to a remote server with TLS?</summary><p>Yes. <code>Config</code> takes <code>username</code>, <code>password</code>, and <code>tls := .system</code> or <code>.rootCA path</code>.</p></details>
       <details><summary>Is it ready for production?</summary><p>v0.1.0 is the first release. It has unit tests, compile-time checks and integration tests against a real server in CI on every push, and benchmarks with enforced targets. Try it, and report what you find on <a href="https://github.com/Volland/typedb-lean/issues">GitHub</a>.</p></details>
       <details><summary>How is it licensed?</summary><p>Apache-2.0.</p></details>

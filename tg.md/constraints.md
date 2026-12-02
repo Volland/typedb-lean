@@ -50,7 +50,7 @@ Lean externs receive owned or borrowed objects, and native handles must be exter
 
 ## Lean toolchain
 
-Lean 4.35 ships `Std.Async` and `Std.Time` (zoned type `Std.Time.DateTime`) but no decimal type, and rejects attributes on structure fields.
+Lean `v4.37.0-rc1` (pinned since 0.2.0; 4.35 before) ships `Std.Async` and `Std.Time` (zoned type `Std.Time.DateTime`) but no decimal type, and rejects attributes on structure fields.
 
 - constrains:: [[decisions#Async on dedicated threads]] {strength: must, source: "Lean 4.35"}
 - constrains:: [[decisions#Precise value types]] {strength: must, source: "Lean 4.35"}
